@@ -197,7 +197,7 @@ unsafe fn get_string_value() -> Vec<u8> {
 	stringValue[0..stringLength as usize].to_owned()
 }
 
-#[link(name="lexer", link="static")]
+#[link(name="lexer", kind="static")]
 extern "C" {
 	static yytext: *mut c_char;
 	static stringLength: u16;
